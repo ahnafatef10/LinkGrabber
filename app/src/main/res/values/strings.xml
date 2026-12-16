@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Link Grabber</string>
+    <string name="instructions">Tap on the floating button to grab link from the currently playing video.</string>
+    <string name="grab_links">Grab links from clipboard</string>
+    <string name="clear">Clear</string>
+    <string name="clipboard_empty">The clipboard is empty.</string>
+    <string name="no_links_found">No Facebook, Instagram, TikTok or YouTube links found.</string>
+    <string name="copied_summary">%1$d links copied  (%2$s)</string>
+    <string name="copied_toast">%1$d links copied to clipboard</string>
+</resources>

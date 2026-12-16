@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.LinkGrabber.Splash" parent="Theme.LinkGrabber">
+        <item name="android:windowBackground">@color/splash</item>
+    </style>
+    <color name="splash">#3C33B3</color>
+</resources>
